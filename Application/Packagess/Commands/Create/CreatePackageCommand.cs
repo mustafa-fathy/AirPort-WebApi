@@ -34,7 +34,9 @@ namespace Application.Packagess.Commands.Create
             {
 
                 var package = _mapper.Map<Package>(request);
-                if (package == null) {
+                package.CreatedById = request.CurrentUserId;
+                package.CreationDate = DateTime.Now;
+
 
 
                 _dbContext.Packages.Add(package);
