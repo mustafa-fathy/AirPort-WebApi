@@ -8,6 +8,8 @@
 
   <ItemGroup>
     <PackageReference Include="AutoMapper" Version="15.1.0" />
+    <PackageReference Include="FluentValidation" Version="12.1.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.0" />
     <PackageReference Include="MediatR" Version="13.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.20" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.20">
@@ -35,8 +37,6 @@
     <Folder Include="Employees\Dtos\" />
     <Folder Include="Employees\Queries\" />
     <Folder Include="Features\Files\Commands\" />
-    <Folder Include="Packagess\Commands\Edit\" />
-    <Folder Include="Packagess\Commands\Delete\" />
     <Folder Include="Packagess\Dtos\" />
     <Folder Include="Packagess\Queries\" />
     <Folder Include="Trips\Commands\Create\" />

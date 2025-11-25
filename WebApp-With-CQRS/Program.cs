@@ -1,10 +1,6 @@
 using Application.Interfaces;
-using Application.Packagess.Commands.Create;
-using Domain.Entities;
-using EllipticCurve.Utils;
 using Infrastructure.Presistence;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.Extensions.DependencyInjection;
 
 namespace WebApp_With_CQRS
 {
@@ -30,10 +26,10 @@ namespace WebApp_With_CQRS
             .RegisterServicesFromAssembly(typeof(IAppDbContext).Assembly));
 
             //AutoMApper
-            builder.Services.AddAutoMapper(op=>
-            {
-                op.CreateMap<CreatePackageCommand, Package>();
 
+            builder.Services.AddAutoMapper(cfg =>
+            {
+                cfg.AddMaps(AppDomain.CurrentDomain.GetAssemblies());
             });
 
 
