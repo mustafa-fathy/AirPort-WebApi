@@ -1,4 +1,5 @@
 ﻿using Application.Packagess.Commands.Create;
+using Application.Packagess.Dtos;
 using AutoMapper;
 using Domain.Entities;
 
@@ -9,9 +10,11 @@ namespace Application.Common.Mappings
         public PackageProfile()
         {
             CreateMap<CreatePackageCommand, Package>()
-                .ForMember(dest => dest.Price, opt => opt.MapFrom(src => src.AdultPrice))
-                .ForMember(dest => dest.CreatedById, opt => opt.MapFrom(src => src.CurrentUserId))
-                .ForMember(dest => dest.CreationDate, opt => opt.MapFrom(src => DateTime.Now));
+                .ForMember(dest => dest.Price, opt => opt.MapFrom(src => src.AdultPrice));
+
+            CreateMap<UpdatePackageDto, Package>()
+                .ForMember(dest => dest.Price, opt => opt.MapFrom(src => src.AdultPrice));
+                
         }
     }
 }

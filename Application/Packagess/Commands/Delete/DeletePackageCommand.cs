@@ -35,7 +35,7 @@ namespace Application.Packagess.Commands.Delete
                     Message = "Deleted Successfully",
                     Result = new
                     {
-                        PackageId = request.Id
+                        PackageId = package.Id
                     }
                 });
             }

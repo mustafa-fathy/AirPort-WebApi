@@ -18,7 +18,6 @@ namespace Application.Packagess.Commands.Create
         public int ToCityId { get; set; }
         public string AboutExploreTour { get; set; }
         public List<string> PackagePlan { get; set; }
-        public DateTime CreationDate { get; set; }
         public string? CurrentUserId { get; set; }
 
         public class CreatePackageHandler : IRequestHandler<CreatePackageCommand, ResponseDto<object>>
