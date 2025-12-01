@@ -25,7 +25,6 @@ namespace Application.Cities.Queries
 
                 var pageSize = 10;
 
-
                 var query = _dbContext.Cities.AsQueryable();
 
                 var totalCount = await query.CountAsync(cancellationToken);
