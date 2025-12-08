@@ -24,6 +24,9 @@ namespace Domain.Entities
         public virtual City City { get; set; }
        
         public ICollection<CityPackage> CityPackages { get; set; }
+        public virtual ICollection<PackagePlan> PackagePlans { get; set; }
+        public virtual ICollection<PackageRegistration> PackageRegistrations { get; set; }
+        public virtual ICollection<PaymentOptionPackage> PaymentOptionPackages { get; set; }
 
 
     }

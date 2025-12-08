@@ -25,6 +25,9 @@ namespace Domain.Entities.Auth
         public virtual Country Country { get; set; }
         public virtual ICollection<Employee> Employees { get; set; }
         public virtual ICollection<Company> Companies { get; set; }
+        public virtual ICollection<Notification> Notifications { get; set; }
+        public virtual ICollection<Balance> Balances { get; set; }
+        public virtual ICollection<TripRegistration> TripRegistrations { get; set; }
 
     }
 }

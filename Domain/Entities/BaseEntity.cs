@@ -2,7 +2,7 @@
 
 namespace Domain.Entities
 {
-    public class BaseEntity
+    public partial class BaseEntity
     {
         [MaxLength(450)]
         public string ?CreatedById { get; set; }
@@ -12,5 +12,15 @@ namespace Domain.Entities
         public DateTime? ModificationDate { get; set; }
         public bool Deleted { get; set; }
         public bool Active { get; set; }
+    }
+    public partial class BaseEntity1
+    {
+        [MaxLength(450)]
+        public string ?CreatedById { get; set; }
+        public DateTime CreationDate { get; set; }
+        [MaxLength(450)]
+        public string? ModifiedById { get; set; }
+        public DateTime? ModificationDate { get; set; }
+        public bool Deleted { get; set; }
     }
 }

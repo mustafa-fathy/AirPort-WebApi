@@ -9,7 +9,10 @@ namespace Domain.Entities
         public int AgentCode { get; set; }
         public DateTime LastLogin { get; set; }
         public decimal Target { get; set; }
+
         public string AppUserId { get; set; }
         public virtual AppUser AppUser { get; set; }
+        public virtual ICollection<DailyGoal> DailyGoals { get; set; }
+        public virtual ICollection<PaymentOptionEmployee> PaymentOptionEmployees { get; set; }
     }
 }

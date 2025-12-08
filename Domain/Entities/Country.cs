@@ -10,7 +10,7 @@ namespace Domain.Entities
         public byte Code { get; set; }
         public string? Icon { get; set; }
         public virtual ICollection<City> Cities { get; set; }
-        public ICollection<AppUser> AppUsers { get; set; }
+        public virtual ICollection<AppUser> AppUsers { get; set; }
 
     }
 }

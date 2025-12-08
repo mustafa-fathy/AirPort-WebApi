@@ -1,0 +1,11 @@
+﻿namespace Domain.Entities
+{
+    public class Restriction
+    {
+        public int Id { get; set; }
+        public string Description { get; set; }
+
+        public int TripId { get; set; }
+        public virtual Trip Trips { get; set; }
+    }
+}
