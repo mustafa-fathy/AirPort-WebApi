@@ -294,7 +294,7 @@ namespace Infrastructure.Migrations
                     b.Property<string>("ConcurrencyStamp")
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("CountryId")
+                    b.Property<int?>("CountryId")
                         .HasColumnType("int");
 
                     b.Property<string>("CreatedById")
@@ -372,6 +372,9 @@ namespace Infrastructure.Migrations
 
                     b.Property<string>("UserName")
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("UserType")
+                        .HasColumnType("int");
 
                     b.Property<int>("code")
                         .HasColumnType("int");
@@ -1930,9 +1933,7 @@ namespace Infrastructure.Migrations
                 {
                     b.HasOne("Domain.Entities.Country", "Country")
                         .WithMany("AppUsers")
-                        .HasForeignKey("CountryId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                        .HasForeignKey("CountryId");
 
                     b.Navigation("Country");
                 });

@@ -31,7 +31,6 @@
     <Folder Include="Companies\Commands\Edit\" />
     <Folder Include="Companies\Dtos\" />
     <Folder Include="Companies\Queries\" />
-    <Folder Include="Employees\Commands\Create\" />
     <Folder Include="Employees\Commands\Delete\" />
     <Folder Include="Employees\Commands\Edit\" />
     <Folder Include="Employees\Dtos\" />
@@ -42,6 +41,10 @@
     <Folder Include="Trips\Commands\Edit\" />
     <Folder Include="Trips\Dtos\" />
     <Folder Include="Trips\Queries\" />
+    <Folder Include="Users\Commands\Delete\" />
+    <Folder Include="Users\Commands\Update\" />
+    <Folder Include="Users\Dtos\" />
+    <Folder Include="Users\Queries\" />
   </ItemGroup>
 
 </Project>
